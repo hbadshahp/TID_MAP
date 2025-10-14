@@ -7,7 +7,8 @@ import os
 # CONFIGURATION
 # ----------------------------
 # EXCEL_FILE = r"C:\path\to\your_file.xlsx"  # Path to Excel file
-EXCEL_FILE = r"C:\Users\Dell\Documents\TID_MAP\TPM.xlsx"
+#EXCEL_FILE = r"C:\Users\Dell\Documents\TID_MAP\TPM.xlsx"
+EXCEL_FILE = r"C:\Users\Dell\OneDrive - AtomOne Technologies\Documents\TID_MAP\TPM.xlsx"
 TABLE_NAME = "tid_map"                      # PostgreSQL table name
 
 # PostgreSQL connection details
@@ -34,7 +35,7 @@ if not os.path.exists(EXCEL_FILE):
 df_excel = pd.read_excel(EXCEL_FILE)
 
 # Ensure column names match database fields
-required_columns = ["CUSTOMER", "MODEL", "PART_NAME", "TOOL_NAME", "EPC", "TID", "TPM"]
+required_columns = ["CUSTOMER", "MODEL", "PART_NAME", "TOOL_NAME", "EPC", "PART_NUMBER", "TPM"]
 df_excel = df_excel[required_columns]
 
 # ----------------------------
