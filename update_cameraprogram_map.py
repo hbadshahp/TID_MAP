@@ -32,7 +32,7 @@ if not os.path.exists(EXCEL_FILE):
     print(f"[{datetime.now()}] ERROR: Excel file not found at {EXCEL_FILE}")
     exit()
 
-df_excel = pd.read_excel(EXCEL_FILE)
+df_excel = pd.read_excel(EXCEL_FILE,dtype=str)
 
 # Ensure column names match database fields
 required_columns = ["MACHINE_NO", "PROGRAM_NO","EPC"]
